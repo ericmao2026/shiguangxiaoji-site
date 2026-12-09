@@ -1,0 +1,71 @@
+{{ define "main" }}
+{{- $posts := where site.RegularPages "Section" "in" (slice "methods" "projects" "notes") -}}
+{{- $sorted := $posts.ByDate.Reverse -}}
+{{- $notes := len (where $posts "Section" "notes") -}}
+{{- $methods := len (where $posts "Section" "methods") -}}
+<div class="wrap">
+
+  <!-- 技术文档抬头 -->
+  <div class="doc-head">
+    <div class="eyebrow"><span>Technical Notes / 腐蚀与防护</span></div>
+    <h1>{{ site.Params.slogan }}</h1>
+    <p class="lede">{{ site.Params.description }}</p>
+    <div class="spec-bar">
+      <div class="cell"><span class="k">Entries / 条目</span><span class="v">{{ len $posts }} <em>篇</em></span></div>
+      <div class="cell"><span class="k">Notes / 笔记</span><span class="v">{{ $notes }} <em>篇</em></span></div>
+      <div class="cell"><span class="k">Methods / 方法</span><span class="v">{{ $methods }} <em>篇</em></span></div>
+      <div class="cell">
+        <span class="k">Latest / 最近更新</span>
+        <span class="v">{{ with index $sorted 0 }}{{ .Date.Format "2006-01-02" }}{{ else }}—{{ end }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- §01 栏目索引 -->
+  <div class="sec-title"><span class="num">§ 01</span>栏目索引<span class="en">/ Index</span><span class="rule"></span></div>
+  <div class="gates">
+    {{- /* 2026-11-26 恢复「方法库」入口；「公开课题」仍为空，继续隐藏。 */ -}}
+    <a class="gate" href="/methods/">
+      <span class="no">SEC. 01</span>
+      <span class="arrow">→</span>
+      <b>方法库 <span class="count">{{ $methods }} ENTRIES</span></b>
+      <span class="desc">评价方法、测试矩阵、数据口径。这里回答「怎么判」。全站最厚的部分。</span>
+    </a>
+    {{- /*
+    <a class="gate" href="/projects/">
+      <span class="no">SEC. 02</span>
+      <span class="arrow">→</span>
+      <b>公开课题 <span class="count">— ENTRIES</span></b>
+      <span class="desc">文献复现、标准比对、公开数据重分析。可复现，可验证。</span>
+    </a>
+    */ -}}
+    <a class="gate" href="{{ "/notes/" | relURL }}">
+      <span class="no">SEC. 02</span>
+      <span class="arrow">→</span>
+      <b>笔记 <span class="count">{{ $notes }} ENTRIES</span></b>
+      <span class="desc">标准精读、失效案例、术语辨析。短篇，随手记。</span>
+    </a>
+  </div>
+
+  <!-- §02 最近更新 -->
+  <div class="sec-title"><span class="num">§ 02</span>最近更新<span class="en">/ Changelog</span><span class="rule"></span></div>
+  {{- if $posts }}
+  <ol class="post-list">
+    {{- range $i, $p := first 10 $sorted }}
+    <li>
+      <span class="seq">{{ printf "%02d" (add $i 1) }}</span>
+      <span class="date">{{ .Date.Format "2006-01-02" }}</span>
+      <span class="body">
+        <a class="t" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <span class="ab">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 70 "" }}{{ end }}</span>
+      </span>
+      <span class="cat {{ if eq .Section "methods" }}m-badge{{ end }}">{{ strings.ToUpper .Section }}</span>
+    </li>
+    {{- end }}
+  </ol>
+  {{- else }}
+  <p style="color:#6b7c84;font-size:14px;">正在写。第一批围绕涂层失效的四种模式与 ISO 12944 的分级逻辑，陆续放上来。</p>
+  {{- end }}
+
+</div>
+{{ end }}

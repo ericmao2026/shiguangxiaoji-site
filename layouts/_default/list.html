@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{- $pages := .Pages.ByDate.Reverse -}}
+<div class="wrap">
+
+  <div class="doc-head">
+    <div class="eyebrow"><span>{{ strings.ToUpper .Section }} / 索引</span></div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+    <div class="spec-bar">
+      <div class="cell"><span class="k">Entries / 条目</span><span class="v">{{ len $pages }} <em>篇</em></span></div>
+      <div class="cell">
+        <span class="k">Latest / 最近更新</span>
+        <span class="v">{{ with index $pages 0 }}{{ .Date.Format "2006-01-02" }}{{ else }}—{{ end }}</span>
+      </div>
+      <div class="cell"><span class="k">Type / 类型</span><span class="v">技术笔记</span></div>
+    </div>
+  </div>
+
+  {{ with .Content }}<div class="post-body" style="margin-bottom:26px;">{{ . }}</div>{{ end }}
+
+  {{- if $pages }}
+  <div class="sec-title"><span class="num">§ 01</span>全部条目<span class="en">/ Entries</span><span class="rule"></span></div>
+  <ol class="post-list">
+    {{- range $i, $p := $pages }}
+    <li>
+      <span class="seq">{{ printf "%02d" (add $i 1) }}</span>
+      <span class="date">{{ .Date.Format "2006-01-02" }}</span>
+      <span class="body">
+        <a class="t" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <span class="ab">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 70 "" }}{{ end }}</span>
+      </span>
+    </li>
+    {{- end }}
+  </ol>
+  {{- else }}
+  <p style="color:#6b7c84;font-size:14px;">这个栏目还没有文章。</p>
+  {{- end }}
+
+</div>
+{{ end }}
