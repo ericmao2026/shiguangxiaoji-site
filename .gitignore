@@ -2,6 +2,7 @@
 public/
 resources/
 .hugo_build.lock
+.last_pages
 
 # ===== 素材卡生成物（PDF 二进制与残留临时文件，只收 .md / .html 源）=====
 素材卡/*.pdf
@@ -23,6 +24,7 @@ deploy/.deploy.env
 上线清单_备案通过后.md
 发文总清单_*.md
 发文计划_*.md
+发文计划_*.html
 发表顺序_*.md
 选题池_*.md
 技术站日历.ics
