@@ -1,6 +1,6 @@
 ---
 title: "吸水率低，就一定阻水好吗？"
-date: 2027-02-07
+date: 2027-03-14
 draft: true
 description: "能存多少水、进水有多快，以及水能否持续穿过，是三个不同的问题。"
 section_label: "笔记"

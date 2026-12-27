@@ -1,6 +1,6 @@
 ---
 title: "剥离强度高，就说明界面结合好吗？"
-date: 2027-02-21
+date: 2027-03-28
 draft: true
 description: "剥离力包含界面分离与接头变形等贡献，数值必须和条件、断口一起解释。"
 section_label: "笔记"

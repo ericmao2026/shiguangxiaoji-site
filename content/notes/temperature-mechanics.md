@@ -1,6 +1,6 @@
 ---
 title: "同一层胶膜，为什么冬天脆、夏天软？"
-date: 2027-01-31
+date: 2027-03-07
 draft: true
 description: "胶膜的力学表现同时取决于温度与受力时间，Tg只描述其中一段转变。"
 section_label: "笔记"

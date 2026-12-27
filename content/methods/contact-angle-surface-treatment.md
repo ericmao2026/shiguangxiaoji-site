@@ -1,6 +1,6 @@
 ---
 title: "接触角变小了，能说明表面处理有效吗？"
-date: 2027-01-13
+date: 2027-02-17
 draft: true
 description: "先明确液体、表面和测量定义，再判断接触角变化能支持到哪一步。"
 section_label: "方法库"

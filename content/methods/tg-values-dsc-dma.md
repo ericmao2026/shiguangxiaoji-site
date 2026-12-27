@@ -1,6 +1,6 @@
 ---
 title: "一个Tg为什么会有几个数？DSC与DMA的口径怎么对齐？"
-date: 2027-02-03
+date: 2027-03-10
 draft: true
 description: "对齐样品状态、信号定义和测量条件，才能解释不同方法得到的Tg。"
 section_label: "方法库"

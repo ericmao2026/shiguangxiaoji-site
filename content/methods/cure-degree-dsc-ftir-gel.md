@@ -1,6 +1,6 @@
 ---
 title: "判断固化程度，DSC、FTIR和凝胶含量各能说明什么？"
-date: 2027-01-20
+date: 2027-02-24
 draft: true
 description: "热流、官能团和不溶部分是三类信号；先定义所需的固化指标。"
 section_label: "方法库"

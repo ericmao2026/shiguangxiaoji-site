@@ -1,6 +1,6 @@
 ---
 title: "交联越充分，胶膜性能就越好吗？"
-date: 2027-01-24
+date: 2027-02-28
 draft: true
 description: "反应转化率、凝胶含量和有效交联密度，描述了三个不同的对象。"
 section_label: "笔记"

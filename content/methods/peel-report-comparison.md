@@ -1,6 +1,6 @@
 ---
 title: "两份剥离报告，什么条件下才有资格比较？"
-date: 2027-02-24
+date: 2027-03-31
 draft: true
 description: "先对齐几何、材料状态、速度和破坏模式，再比较平均剥离力。"
 section_label: "方法库"

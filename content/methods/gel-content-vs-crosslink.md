@@ -1,6 +1,6 @@
 ---
 title: "凝胶含量高，能说明交联密度高吗？"
-date: 2027-01-27
+date: 2027-03-03
 draft: true
 description: "不溶比例、平衡溶胀和橡胶态模量，对网络给出不同层次的证据。"
 section_label: "方法库"

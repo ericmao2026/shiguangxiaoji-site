@@ -1,6 +1,6 @@
 ---
 title: "没有外力，胶膜为什么也会开裂？"
-date: 2027-02-14
+date: 2027-03-21
 draft: true
 description: "膜想收缩、基材限制它收缩，载荷就可以在成膜过程中形成。"
 section_label: "笔记"

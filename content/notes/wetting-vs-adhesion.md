@@ -1,6 +1,6 @@
 ---
 title: "胶铺开了，为什么还是粘不牢？"
-date: 2027-01-10
+date: 2027-02-14
 draft: true
 description: "润湿让胶有机会接触表面，粘接还要经过结合、固化和环境作用的考验。"
 section_label: "笔记"

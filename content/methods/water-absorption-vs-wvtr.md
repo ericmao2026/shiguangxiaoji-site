@@ -1,6 +1,6 @@
 ---
 title: "吸水率与水蒸气透过率，分别回答什么问题？"
-date: 2027-02-10
+date: 2027-03-17
 draft: true
 description: "区分净增重、透过通量和材料参数，并把条件带入比较。"
 section_label: "方法库"

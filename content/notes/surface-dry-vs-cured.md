@@ -1,6 +1,6 @@
 ---
 title: "表面不粘手，里面就固化了吗？"
-date: 2027-01-17
+date: 2027-02-21
 draft: true
 description: "表面状态、溶剂挥发与反应转化率，不能用一个“干了”概括。"
 section_label: "笔记"
