@@ -1,7 +1,7 @@
 ---
 title: "拉拔、划格、划痕：三个附着力测试，各答什么问题"
 date: 2027-01-03
-draft: true
+draft: false
 description: "三个方法都叫『附着力测试』，但一个数以 MPa 计、一个数以等级计、一个数以牛顿计。它们测的不是同一件事。"
 section_label: "笔记"
 tags: ["附着力", "测试方法", "判据"]

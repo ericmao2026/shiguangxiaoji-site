@@ -1,7 +1,7 @@
 ---
 title: "ISO 12944 的 C1–CX 怎么读，以及它不告诉你的事"
 date: 2027-01-10
-draft: true
+draft: false
 description: "C5 和 CX 差一个字母，差的是环境等级。但这个分级只告诉你环境多凶，不告诉你哪套涂层能扛住。"
 section_label: "笔记"
 tags: ["标准", "环境分级", "ISO 12944"]

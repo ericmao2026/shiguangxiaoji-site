@@ -1,7 +1,7 @@
 ---
 title: "盐雾 1000 小时，不等于海里 1 年"
 date: 2027-01-17
-draft: true
+draft: false
 description: "盐雾箱是筛选工具，不是寿命时钟。把小时数直接换算成服役年限，是防腐领域最普遍的误读之一。"
 section_label: "笔记"
 tags: ["盐雾试验", "加速老化", "户外实证"]
