@@ -18,7 +18,7 @@ timeZone = "Asia/Shanghai"
 [params]
   author = "毛强强"
   slogan = "让数据说话，让判断署名。"
-  description = "腐蚀与防护、涂层失效与评价方法的学习笔记。只写公开文献与通用方法，不写任何一家公司的具体工作。"
+  description = "腐蚀与防护、光伏胶膜材料及评价方法的学习笔记。以公开文献与通用原理为依据。"
   email = "190653819@qq.com"   # 填了即出现在页脚（mailto 链接）；留空则整段不渲染
   since = "2026"
 
@@ -64,3 +64,14 @@ timeZone = "Asia/Shanghai"
   name = "关于"
   pageRef = "/about"
   weight = 40
+
+[[menu.main]]
+  name = "光伏胶膜"
+  pageRef = "/pv-film"
+  weight = 20
+
+[markup.goldmark.extensions.passthrough]
+  enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+  block = [['\[', '\]'], ['$$', '$$']]
+  inline = [['\(', '\)']]

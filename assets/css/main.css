@@ -298,3 +298,8 @@ article.post{ background:var(--paper); border:1px solid var(--line); border-top:
   .post-body hr:last-child,.post-body hr + p:last-child{ margin-bottom:0; }
   article.post,.post-body{ margin-bottom:0; padding-bottom:0; }
 }
+
+/* 构建时生成MathML，客户端无需脚本 */
+.post-body math[display="block"]{display:block;max-width:100%;overflow-x:auto;margin:1.3em 0;padding:.5em 0;font-size:1.1em;}
+
+.series-toc{border:1px solid var(--line);background:var(--paper);padding:16px 22px;margin:20px 0 28px;font-size:.9em;}

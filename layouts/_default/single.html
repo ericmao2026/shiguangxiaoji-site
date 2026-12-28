@@ -13,6 +13,8 @@
       </div>
     </div>
 
+    {{ if eq .Section "pv-film" }}<nav class="post-body series-toc" aria-label="文章目录"><strong>本文目录</strong>{{ .TableOfContents }}</nav>{{ end }}
+
     <div class="post-body">
       {{ .Content }}
     </div>

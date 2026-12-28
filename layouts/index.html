@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- $posts := where site.RegularPages "Section" "in" (slice "methods" "projects" "notes") -}}
+{{- $posts := where site.RegularPages "Section" "in" (slice "methods" "projects" "notes" "pv-film") -}}
 {{- $sorted := $posts.ByDate.Reverse -}}
 {{- $notes := len (where $posts "Section" "notes") -}}
 {{- $methods := len (where $posts "Section" "methods") -}}
@@ -7,7 +7,7 @@
 
   <!-- 技术文档抬头 -->
   <div class="doc-head">
-    <div class="eyebrow"><span>Technical Notes / 腐蚀与防护</span></div>
+    <div class="eyebrow"><span>Technical Notes / 材料与评价</span></div>
     <h1>{{ site.Params.slogan }}</h1>
     <p class="lede">{{ site.Params.description }}</p>
     <div class="spec-bar">
